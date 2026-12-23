@@ -1,0 +1,6 @@
+{
+  "name": "Gestão de Processos — Grupo Geraldo Oliveira",
+  "description": "Sistema de gestão de processos, documentos, cadeia de valor, indicadores de desempenho e planos de ação do Grupo Geraldo Oliveira.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
